@@ -61,7 +61,7 @@
       "properties-reader": "3.0.1",
       "tmp": "0.2.7",
       "tslib": "2.9.1",
-      "tsx": "4.23.15",
+      "tsx": "4.23.16",
       "typescript": "7.0.2",
       "vitest": "5.1.2"
    },
